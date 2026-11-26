@@ -1,0 +1,40 @@
+Dawn -- Freeware License
+
+Copyright (c) 2026 NSY (dawn@dawn1ai.com). All rights reserved.
+
+1. Permission. You may download, install and use Dawn version 1 ("the Software") free of charge,
+   for personal or commercial purposes, on any number of computers.
+
+2. Sharing. You may give exact, unchanged copies of the official installation files
+   to others, free of charge, provided this license goes with them. You may not sell
+   the Software or charge for it, on its own or as part of another product, without
+   written permission.
+
+3. Restrictions. You may not modify, decompile, disassemble or reverse-engineer the
+   Software, or remove or alter any notice in it, except where the law expressly
+   allows this despite this restriction. You may not distribute modified copies.
+
+4. Third-party components. The Software includes open-source components that are
+   licensed to you under their own licenses (listed in THIRD_PARTY_NOTICES.md).
+   Nothing in this license limits your rights under those licenses. Language models
+   that you download through Ollama are not part of the Software; their own terms
+   apply to them.
+
+5. Your data. The Software stores your data on your own computer. You are responsible
+   for keeping it and for making backups.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. Answers produced by the
+   Software come from language models and may be wrong; do not rely on them for
+   medical, legal, financial or safety decisions.
+
+7. Limitation of liability. TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+   SOFTWARE OR ITS USE. Nothing in this license excludes rights that consumer law
+   gives you and that cannot be excluded.
+
+8. Termination. If you break these terms, your permission to use the Software ends.
+
+9. Donations are voluntary gifts; they do not buy support, features or any other right.
